@@ -93,7 +93,7 @@ public class VentanaPrinpal extends javax.swing.JFrame {
         VistaEquipo4Principal equipo4= new VistaEquipo4Principal();
         contenedorPrincipal.add(equipo4);
         equipo4.setVisible(true);
-        
+        //hola
         
         
         
